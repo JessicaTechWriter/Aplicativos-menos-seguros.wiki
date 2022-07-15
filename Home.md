@@ -1,4 +1,4 @@
-# Aplicativos-menos-seguros wiki!
+# Aplicativos-menos-seguros
 
 
 [Link do texto original](https://tdn.totvs.com/x/2O_GKQ)
