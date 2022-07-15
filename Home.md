@@ -8,7 +8,7 @@
 
 O objetivo deste guia é orientar ao usuário a realização das configurações para ativar a verificação em duas etapas e como criar e usar senhas de aplicativo na conta Google. Esta configuração possibilitará testar o envio de e-mails através de uma conta gmail, fazendo - se necessária devido a atualização dos protocolos de segurança da Google a qual desabilitou a opção de aplicativos menos seguros oficialmente a partir de 30 de maio de 2022.
 
-![Configurações Google](https://tdn.totvs.com/download/attachments/696709080/Seguran%C3%A7a%20Google.JPG?version=1&modificationDate=1656949076477&api=v2)
+![Configurações Google](https://github.com/JessicaTechWriter/Aplicativos-menos-seguros/blob/main/Seguran%C3%A7a%20Google.JPG)
 
 **NOTA:** Para mais informações sobre esta atualização, acesse o comunicado oficial e confira mais detalhes sobre os [aplicativos menos seguros e a Conta do Google.](https://support.google.com/accounts/answer/6010255)
 
