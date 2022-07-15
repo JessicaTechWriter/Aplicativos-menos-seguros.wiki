@@ -23,11 +23,11 @@ Para que o usuário consiga testar o envio de e-mails do aplicativo o qual neces
 
 A [verificação em duas etapas](https://tdn.totvs.com/download/attachments/696709080/Verifica%C3%A7%C3%A3o%20em%20duas%20etapas.png?version=1&modificationDate=1656971462587&api=v2), é um recurso que oferece uma proteção extra à conta gmail utilizada, contribuindo para potencializar a segurança entre os usuários.
 
-[Clique aqui](https://support.google.com/accounts/answer/185839?hl=pt-BR&co=GENIE.Platform%3DDesktop) e siga as instruções disponíveis na página oficial da Google de como ativar a configuração em duas etapas.
+>[Clique aqui](https://support.google.com/accounts/answer/185839?hl=pt-BR&co=GENIE.Platform%3DDesktop) e siga as instruções disponíveis na página oficial da Google de como ativar a configuração em duas etapas.
 
 ### Criar e usar senha de aplicativo
 ***
 
 Já a senha de aplicativo, é um recurso que gera [senhas aleatórias](https://tdn.totvs.com/download/attachments/696709080/senhaappgerada.png?version=1&modificationDate=1656971351497&api=v2) contendo 16 caracteres e que serão exibidas apenas uma única vez em cada geração. Estas senhas tem como finalidade "substituir" a senha original da conta Google apenas no contexto de um único aplicativo, por exemplo, no caso do TOTVS Fluig Plataforma.
 
-[Clique aqui](https://support.google.com/accounts/answer/185833?hl=pt-BR#zippy=) e siga as instruções disponíveis na página oficial da Google de como criar e usar senhas de aplicativo.
+>[Clique aqui](https://support.google.com/accounts/answer/185833?hl=pt-BR#zippy=) e siga as instruções disponíveis na página oficial da Google de como criar e usar senhas de aplicativo.
